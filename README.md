@@ -31,7 +31,7 @@ Codex 的 Computer Use 服务（`SkyComputerUseService`）会校验 **连它的�
 前置：macOS；已安装 ChatGPT / Codex 桌面 App，并在里面用 Computer Use 成功操作过一次 App（插件这时才会下载到 `~/.codex`）；已安装 Claude Code CLI。
 
 ```bash
-git clone https://github.com/<owner>/cua-bridge-for-claude-code.git
+git clone https://github.com/edwluo/cua-bridge-for-claude-code.git
 cd cua-bridge-for-claude-code
 ./install.sh
 claude mcp get cua_repl     # 期望 Status: ✔ Connected
